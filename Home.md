@@ -16,4 +16,11 @@ long long 拥有8个byte，可以表示-99999...999 ~ 999...999 (18个9).
 
 参考：
 * mysql：https://github.com/mysql/mysql-server/blob/8.0/strings/decimal.cc
+  
+   4bytes 表示 9个digits
 * postgres：https://doxygen.postgresql.org/backend_2utils_2adt_2numeric_8c_source.html
+
+   2 bytes 表示 4个digits
+* mapd: https://www.omnisci.com/docs/latest/5_datatypes.html
+
+   8个bytes表示18个digits，最多18位

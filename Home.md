@@ -1,4 +1,3 @@
-Welcome to the decimal wiki!
 sql decimal允许用户自定义digits位数。（mysql 源码注释中包含了sql标准对decimal的描述）
 
 使用long long作为decimal数据类型的底层表示。另外还需要一个额外存储记录scale（取值0-18）

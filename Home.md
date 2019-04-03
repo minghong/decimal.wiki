@@ -12,7 +12,7 @@ long long 拥有8个byte，可以表示-99999...999 ~ 999...999 (18个9).
   + 两个longlong相乘
   + 由相乘两数的scale计算记过的scale
 * 除法：
-  + 结果scale参考sql server，最多保留6位小数
+  + 结果scale取除数和被除数的scale与6的最大值。参考sql server实现，最少保留6位小数。
 
 参考：
 * mysql：https://github.com/mysql/mysql-server/blob/8.0/strings/decimal.cc

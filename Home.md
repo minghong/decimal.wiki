@@ -1,6 +1,10 @@
 Welcome to the decimal wiki!
+sql decimal允许用户自定义digits位数。（mysql 源码注释中包含了sql标准对decimal的描述）
+
 使用long long作为decimal数据类型的底层表示。另外还需要一个额外存储记录scale（取值0-18）
+
 long long 拥有8个byte，可以表示-99999...999 ~ 999...999 (18个9).
+
 因此decimal的加减乘除都可转化为long long的计算。
 * 加减法：
   + 对齐小数点，即将scale小的decimal对应的longlong乘以10^(scale1-scale2)
@@ -10,3 +14,7 @@ long long 拥有8个byte，可以表示-99999...999 ~ 999...999 (18个9).
   + 由相乘两数的scale计算记过的scale
 * 除法：
   + 转换为double相除
+
+参考：
+mysql：https://github.com/mysql/mysql-server/blob/8.0/strings/decimal.cc
+postgres：https://doxygen.postgresql.org/backend_2utils_2adt_2numeric_8c_source.html

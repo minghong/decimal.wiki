@@ -16,5 +16,5 @@ long long 拥有8个byte，可以表示-99999...999 ~ 999...999 (18个9).
   + 转换为double相除
 
 参考：
-mysql：https://github.com/mysql/mysql-server/blob/8.0/strings/decimal.cc
-postgres：https://doxygen.postgresql.org/backend_2utils_2adt_2numeric_8c_source.html
+* mysql：https://github.com/mysql/mysql-server/blob/8.0/strings/decimal.cc
+* postgres：https://doxygen.postgresql.org/backend_2utils_2adt_2numeric_8c_source.html

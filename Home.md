@@ -24,3 +24,6 @@ long long 拥有8个byte，可以表示-99999...999 ~ 999...999 (18个9).
 * mapd: https://www.omnisci.com/docs/latest/5_datatypes.html
 
    8个bytes表示18个digits，最多18位
+* sql server: https://docs.microsoft.com/en-us/previous-versions/sql/sql-server-2005/ms190476(v=sql.90)
+
+  precision <= 38
